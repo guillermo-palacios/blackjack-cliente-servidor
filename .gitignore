@@ -1,0 +1,10 @@
+# Ignorar ejecutables compilados
+ClienteBlackJack
+ServidorBlackJack
+*.o
+
+# Ignorar archivos de texto
+*.txt
+
+# Ignorar archivos de IDE
+.vscode/
